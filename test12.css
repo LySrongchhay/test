@@ -1,0 +1,326 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: auto;
+    place-content: center;
+    place-items: center;
+    
+}
+.box{
+    width: 75%;
+    height: auto;
+    
+}
+.box .headertop{
+    width: 100%;
+    height: 45px;
+    place-content: center;
+    place-items: center;
+    background-color: rgb(4, 111, 252);
+    display: flex;
+    gap: 10px;
+    & .personal{
+        display: flex;
+        gap: 10px;
+        width: auto;
+        height: 100%;
+        
+        & .p1,.p2{
+            display: flex;   
+            gap: 0px;
+        }
+        
+        & i,p{
+            background-color: white;
+            place-content: center;
+            place-items: center;
+            
+        }
+        & p{
+            padding-right: 20px;
+        }
+        & i{
+            width: auto;
+            height: 100%;
+            padding-left: 20px;
+            padding-right: 5px;
+        }
+    }
+    & ul{
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        & a{
+            text-decoration: none;
+            color: white;
+        }
+
+    }
+    
+}
+.box .headerbody{
+    width: 100%;
+    height: 30vh;
+    place-content: center;
+    place-items: center;
+    background-color: whitesmoke;
+    & h1{
+        color: rgb(5, 83, 238);
+    }
+    & .center{
+        display: grid;
+        grid-template-columns: repeat(4,auto);
+        gap: 10px;
+        & .smallbox{
+            margin-top: 10px;
+            width: 200px;
+            height: 150px;
+            
+            place-content: center;
+            place-items: center;
+            display: grid;
+            gap: 10px;
+            grid-template-rows: repeat(3,auto);
+
+            & p{
+                color: rgb(0, 114, 235);
+                font-size: 20px;
+            }
+            & i{
+                font-size: 40px;
+                
+                color: rgb(0, 114, 235);
+    
+            }
+            & button{
+                background-color: rgb(0, 114, 235);
+                color: white;
+                height: 30px;
+                width: 170px;
+                font-size: 15px;
+                border: none;
+                border-radius: 5px;
+            }
+            & button:hover:active{
+                background-color: rgb(3, 99, 190);
+            }
+        }
+    }
+
+}
+.body{
+    margin-top: 5px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 28px;
+    background-color: white;
+    place-items: center;
+    place-content: center;
+    & .bodybox{
+        width: 347px;
+        height: auto;
+        background-color: rgb(239, 237, 234);
+        
+        & img{
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            
+       }
+       & pre{
+        font-size: 22px;
+        font-weight: 900;
+        color: rgb(0, 114, 235);
+       } 
+       & span{
+            font-weight: 700;
+       }  
+       & button{
+        width: 95%;
+        height: 30px;
+        margin-left: 10px;
+        margin-top: 10px;
+        margin-bottom: 15px;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        background-color: rgb(0, 114, 235);
+        
+       }
+    }
+}
+.bodybox p:nth-of-type(1){
+    color: rgb(0, 114, 235);
+    margin-top: 20px;
+    margin-bottom: 15px;
+    
+}
+.bodybox p,pre{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.footer{
+    margin-top: 5px;
+    background-color: rgb(4, 111, 252);
+    width: 100%;
+    height: auto;
+    place-items: center;
+    & .bigblock{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        & .block1{
+            
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding-top: 20px;
+            padding-left: 30px;
+            & .phonenum{
+                display: flex;
+                padding-top: 3px;
+                gap: 10px;
+                 & p{
+                    color: white;
+                }
+                
+            }
+            & .email{
+                display: flex;
+                gap: 10px;
+                
+                & p{
+                    color: white;
+                }
+            }
+            & p{
+                color: #fcc00a;
+                font-size: 20px;
+                font-weight: 700;
+            }
+            & i{
+                color:#fcc00a ;
+            }
+        }
+    }
+    & .block2{
+        padding-top: 20px;
+        padding-left: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding-bottom: 10px;
+        & p{
+            font-size: 20px;
+            font-weight: 700;
+            color: #fcc00a;
+        }
+
+        & ul{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            
+            list-style: none;
+            & a{
+                text-decoration: none;
+                font-size: 20px;
+                color: white;
+            }
+        }
+    }
+    & .block3{
+        padding-top: 20px;
+        padding-left: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding-bottom: 10px;
+        & p{
+            font-size: 20px;
+            font-weight: 700;
+            color: #fcc00a;
+        }
+
+        & ul{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            
+            list-style: none;
+            & a{
+                text-decoration: none;
+                font-size: 20px;
+                color: white;
+            }
+        }
+    }
+    & .block4{
+        padding-top: 50px;
+        padding-left: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-right: 20px;
+        & p{
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+        }
+        & button{
+            background-color: #fcc00a;
+            border: none;
+            border-radius: 5px;
+            width: 100px;
+            height: 30px;
+            color: rgb(255, 255, 255);
+            font-size: 15px;
+        }
+        & button:hover:active{
+            background-color: #e1a900;
+            
+        }
+        & button:hover{
+            background-color: #ffd34f;
+            
+        }
+        & .inputemail{
+            place-content: center;
+            background-color: white;
+            height: 30px;
+            width: 200px;
+            & input{
+                border: none;
+                outline: none;
+                padding-bottom: 2px;
+                font-size: 13px;
+            }
+            
+        }
+        
+    }
+    & hr{
+        font-size: 3px;
+        width: 100%;
+    }
+    & .icon{
+        padding-top: 10px;
+        padding-bottom: 10px;
+        display: flex;
+        gap: 30px;
+        & i{
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            background-color: #fcc00a;
+            place-content: center;
+            color: white;
+        }
+    }
+}
